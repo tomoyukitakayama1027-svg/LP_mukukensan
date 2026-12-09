@@ -1,5 +1,5 @@
 // 申し込みフォームのURL。決まったらここに入れると「オンライン面談に申し込む」ボタンの飛び先になる
-var FORM_URL = 'https://resilient-bagel-c1a.notion.site/3202e3257cf480a8b157d3d3df55181b';
+var FORM_URL = 'https://midi-salsa-fcd.notion.site/431f3623c8288120a42df9bec1252281';
 
 (function () {
   // スクロールでふわっと表示
