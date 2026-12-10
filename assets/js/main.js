@@ -1,5 +1,5 @@
 // 申し込みフォームのURL。決まったらここに入れると「オンライン面談に申し込む」ボタンの飛び先になる
-var FORM_URL = 'https://midi-salsa-fcd.notion.site/431f3623c8288120a42df9bec1252281';
+var FORM_URL = 'https://docs.google.com/forms/d/e/1FAIpQLSfKGMQ1d13XG0-JmoMRvqejwZngy9XaHybDoMi2TI-Z2aB3FQ/viewform';
 
 (function () {
   // スクロールでふわっと表示
