@@ -207,7 +207,7 @@ section { padding: 100px 24px; }
 .recruit { text-align: center; }
 .recruit .badge { display: inline-block; background: var(--shu); color: #fff; font-weight: 700; font-size: 0.84rem; letter-spacing: 0.1em; padding: 4px 16px; border-radius: 999px; }
 .recruit p { margin-top: 10px; font-size: 0.95rem; }
-.price { margin-top: 28px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.price { margin-top: 28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
 .price div { background: var(--paper); border-radius: 12px; padding: 18px 10px; text-align: center; }
 .price dt { font-size: 0.8rem; font-weight: 700; color: var(--ink-mute); }
 .price dd { margin-top: 2px; font-family: var(--serif); font-size: 1.6rem; font-weight: 800; line-height: 1.4; }
@@ -309,7 +309,7 @@ footer .copy { margin-top: 14px; font-size: 0.72rem; color: var(--ink-mute); }
   .btn-lg { font-size: 0.95rem; letter-spacing: 0.02em; padding: 17px 14px; }
 }
 .price dd small { white-space: nowrap; }
-@media (max-width: 600px) { .price dd small { display: block; font-size: 0.55em; line-height: 1.4; } }
+@media (max-width: 600px) { .price { grid-template-columns: repeat(2, 1fr); } .price dd small { display: block; font-size: 0.55em; line-height: 1.4; } }
 
 /* ---------- 定例会でやっていること ---------- */
 .regular { margin-top: 8px; }
